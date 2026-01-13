@@ -30,9 +30,9 @@ function App() {
                           false 면 Exam1 렌더링 되지 않음
       */}
       {/* <Exam5 /> */}
-      {/* <TodoList /> */}
+       <TodoList /> 
       {/* <Exam6 /> */}
-      <Exam7 />
+      {/* <Exam7 /> */}
     </>
   )
 }
